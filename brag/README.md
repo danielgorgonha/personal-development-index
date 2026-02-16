@@ -14,7 +14,6 @@ This folder holds **brag documents**: evidence of what you did (achievements, im
 - Detailed project docs that support the main brag (e.g. Deega Labs)
 
 **Do not include here (they live elsewhere):**
-- **Resume customization guide** → root of personal-development-index (process for applying to jobs)
 - **Historical PDI** → root of personal-development-index (old plan, not achievements)
 - **LinkedIn copy/paste text** → `pessoal/linkedin-about-and-metrics.md` (when you update it, reflect in brag)
 
